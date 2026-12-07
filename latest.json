@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08a",
-  "notes": "First version with the update button. Walkthrough for new users, the Make it yours center, and pinnable chart menus.",
-  "file": "Opal Journal 2026-12-08a.zip"
+  "version": "2026-12-08c",
+  "notes": "Simpler folder: one Opal file to double-click (close its window to stop Opal) and a full guide in Read me. Greeting is now just Good morning/afternoon/evening/night.",
+  "file": "Opal 2026-12-08c.zip"
 }
