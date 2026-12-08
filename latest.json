@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08g",
-  "notes": "Charts start in the Classic colours, with a small hint that colours and look can be changed (gear button).",
+  "version": "2026-12-08h",
+  "notes": "Backtester fix: the first price download now gets the last 3 weeks, and every-trade downloads also make the candles the backtester needs.",
   "file": "Opal.zip"
 }
