@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08h",
-  "notes": "Backtester fix: the first price download now gets the last 3 weeks, and every-trade downloads also make the candles the backtester needs.",
+  "version": "2026-12-08i",
+  "notes": "Backtester fix: days of tick data you already downloaded from Databento now show up too (candles are built from them on start).",
   "file": "Opal.zip"
 }
