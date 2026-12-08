@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08e",
-  "notes": "Chart > Data > Tick data can now load a single Opal market data file (.duckdb). Broken trade sizes in tick files no longer count as volume.",
-  "file": "Opal 2026-12-08e.zip"
+  "version": "2026-12-08f",
+  "notes": "Tick data: pasting the folder that holds an Opal market data file now works too.",
+  "file": "Opal 2026-12-08f.zip"
 }
