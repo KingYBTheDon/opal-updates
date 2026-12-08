@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08f",
-  "notes": "Tick data: pasting the folder that holds an Opal market data file now works too.",
-  "file": "Opal 2026-12-08f.zip"
+  "version": "2026-12-08g",
+  "notes": "Charts start in the Classic colours, with a small hint that colours and look can be changed (gear button).",
+  "file": "Opal 2026-12-08g.zip"
 }
