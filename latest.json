@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-08i",
-  "notes": "Backtester fix: days of tick data you already downloaded from Databento now show up too (candles are built from them on start).",
+  "version": "2026-12-09a",
+  "notes": "The app code now ships compiled, so it can't be read or easily edited. Same features, nothing to do on your side.",
   "file": "Opal.zip"
 }
