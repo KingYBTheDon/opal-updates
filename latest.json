@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09b",
-  "notes": "Housekeeping; no change you need to do anything about.",
+  "version": "2026-12-09g",
+  "notes": "Customizable drawing tools (opacity, fill, box divider lines), a clearer drawing sidebar, and a right-click / click-to-order menu on the chart. After this update, future updates install themselves automatically.",
   "file": "Opal.zip"
 }
