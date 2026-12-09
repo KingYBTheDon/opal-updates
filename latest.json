@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09a",
-  "notes": "The app code now ships compiled, so it can't be read or easily edited. Same features, nothing to do on your side.",
+  "version": "2026-12-09b",
+  "notes": "Housekeeping; no change you need to do anything about.",
   "file": "Opal.zip"
 }
