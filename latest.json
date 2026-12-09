@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-09g",
-  "notes": "Customizable drawing tools (opacity, fill, box divider lines), a clearer drawing sidebar, and a right-click / click-to-order menu on the chart. After this update, future updates install themselves automatically.",
+  "version": "2026-12-09h",
+  "notes": "Customizable drawing tools, a clearer drawing sidebar, right-click + click-to-order on the chart, and the before-trade checklist is now off by default (turn it on in a backtest's options). After this, updates install themselves automatically.",
   "file": "Opal.zip"
 }
